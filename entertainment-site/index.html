@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>온빛엔터테인먼트</title>
+<meta name="description" content="공연 및 가수 섭외 전문 온빛엔터테인먼트(임시 이름)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;800&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<section class="hero" aria-label="메인 비주얼">
+  <div class="slide on"><img src="assets/hero1.svg" alt="무대 위 아티스트 이미지 1"></div>
+  <div class="slide"><img src="assets/hero2.svg" alt="무대 위 아티스트 이미지 2"></div>
+  <div class="slide"><img src="assets/hero3.svg" alt="무대 위 아티스트 이미지 3"></div>
+  <button class="hero-nav prev" aria-label="이전">‹</button>
+  <button class="hero-nav next" aria-label="다음">›</button>
+  <div class="hero-dots"></div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-title"><h2>GALLERY</h2></div>
+    <div class="masonry"><figure class="reveal"><img src="assets/artist1.svg" alt="아티스트 A 프로필" loading="lazy"><figcaption>아티스트 A 프로필</figcaption></figure><figure class="reveal"><img src="assets/artist2.svg" alt="아티스트 B 프로필" loading="lazy"><figcaption>아티스트 B 프로필</figcaption></figure><figure class="reveal"><img src="assets/artist3.svg" alt="듀오 C 무대 의상" loading="lazy"><figcaption>듀오 C 무대 의상</figcaption></figure><figure class="reveal"><img src="assets/artist3.svg" alt="듀오 C 콘셉트 컷" loading="lazy"><figcaption>듀오 C 콘셉트 컷</figcaption></figure><figure class="reveal"><img src="assets/artist5.svg" alt="아티스트 D 프로필" loading="lazy"><figcaption>아티스트 D 프로필</figcaption></figure><figure class="reveal"><img src="assets/artist3.svg" alt="듀오 C 포스터" loading="lazy"><figcaption>듀오 C 포스터</figcaption></figure><figure class="reveal"><img src="assets/artist4.svg" alt="아티스트 E 프로필" loading="lazy"><figcaption>아티스트 E 프로필</figcaption></figure></div>
+  </div>
+</section>
+<section class="cta">
+  <h2 class="reveal">무대 위의 순간을 오래 남을 기억으로 만듭니다.</h2>
+  <p class="reveal">We turn every stage into a moment worth remembering.</p>
+  <a href="#contact">섭외문의</a>
+</section>
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-title light"><h2>contact</h2></div>
+    <p class="contact-info">Phone : 010-0000-0000<br>Email : contact@example.com</p>
+    <form class="form" novalidate>
+      <label for="f-name">Name<span class="req">✓</span></label>
+      <input id="f-name" name="name" type="text" autocomplete="name">
+      <label for="f-email">Email</label>
+      <input id="f-email" name="email" type="email" autocomplete="email">
+      <label for="f-title">Title</label>
+      <input id="f-title" name="title" type="text">
+      <label for="f-msg">Message</label>
+      <textarea id="f-msg" name="message"></textarea>
+      <label>Agreement<span class="req">✓</span></label>
+      <div class="agree-box">- 목적: 문의 접수 및 상담<br>- 항목: 이름, Email, 제목, 내용<br>- 보유기간: 목적 달성 완료 시 즉시 삭제 (단, 내부방침 및 관계법령의 규정에 의하여 보존할 필요가 있는 경우 일정기간 동안 보관)<br><br>※ 개인정보 수집 및 이용에 동의하지 않을 권리가 있으며, 동의를 거부하실 경우 문의 접수 및 상담이 불가합니다.</div>
+      <label class="agree-check"><input type="checkbox" name="agree"> Agree To Our Privacy Policy</label>
+      <button class="btn-send" type="submit">Send</button>
+      <p class="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="script.js"></script>
+</body>
+</html>
